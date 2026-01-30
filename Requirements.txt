@@ -1,0 +1,8 @@
+
+Devlopment language = python 
+Libraries= pandas
+           numpy
+           matplotlib
+           seaborn
+For Graphical Presentation = matplotlib
+                             seaborn 
